@@ -16,7 +16,7 @@ $(document).ready(function(){
 ```
 ###MooTools
 ```html
-<div data-attach="Carousel" data-carousel-options='{ "width": 100 }'>
+<div data-attach="Carousel" data-carousel-options="{'width': 100}">
 ..
 </div>
 ```
