@@ -22,7 +22,7 @@ $(document).ready(function(){
 ```
 ```js
 Attach.add('Carousel', function(el){
-  new Carousel($(el), JSON.decode($(el).get('data-carousel-options')));
+  new Carousel(el, JSON.decode(el.get('data-carousel-options')));
 });
 ```
 ```js
