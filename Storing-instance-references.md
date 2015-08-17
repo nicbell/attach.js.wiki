@@ -6,7 +6,7 @@
 ```
 ```js
 Attach.add('Carousel', function(el){
-  el['Carousel'] = el['Carousel'] = new Carousel(el);
+  el['Carousel'] = el['Carousel'] || new Carousel(el);
 });
 ```
 You may want to access instance later, this is easy because it is stored against the element.
