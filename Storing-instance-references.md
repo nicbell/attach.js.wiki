@@ -1,3 +1,20 @@
+###Native
+```html
+<div data-attach="Carousel" data-carousel-options='{ "width": 100 }'>
+..
+</div>
+```
+```js
+Attach.add('Carousel', function(el){
+  el['Carousel'] = el['Carousel'] = new Carousel(el);
+});
+```
+You may want to access instance later, this is easy because it is stored against the element.
+```js
+var carousel = el['Carousel'];
+carousel.showNext();
+```
+
 ###jQuery
 ```html
 <div data-attach="Carousel" data-carousel-options='{ "width": 100 }'>
